@@ -1,0 +1,25 @@
+{
+    "name": "zionframework/foundation",
+    "type": "library",
+    "description": "Provides the foundation of the Zion framework",
+    "keywords": [
+        "zion",
+        "foundation"
+    ],
+    "minimum-stability": "dev",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Georgijs Kļaviņš",
+            "email": "georgijs.klavins@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zion\\Foundation\\": ""
+        }
+    }
+}
